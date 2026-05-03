@@ -22,3 +22,4 @@ Fitur fitur yang terdapat didalam aplikasi ini :
 
 
 Created by Mangandaralam Sakti - Student At SMKN 1 Jakarta
+Demo: [https://www.youtube.com/watch?v=1_QpDVOkW_8&t=2451s](https://www.youtube.com/watch?v=1_QpDVOkW_8&t=2451s)
