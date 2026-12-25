@@ -13,7 +13,10 @@ if(isset($_POST["signIn"]) ) {
   $nama = strtolower($_POST["nama_admin"]);
   $password = $_POST["password"];
   
-  $result = mysqli_query($connect, "SELECT * FROM admin WHERE nama_admin = '$nama' AND password = '$password' ");
+  $stmt = mysqli_prepare($connect, "SELECT * FROM admin WHERE nama_admin = ? AND password = ?");
+  mysqli_stmt_bind_param($stmt, "ss", $nama, $password);
+  mysqli_stmt_execute($stmt);
+  $result = mysqli_stmt_get_result($stmt);
   
   if(mysqli_num_rows($result) === 1) {
     //SET SESSION 
